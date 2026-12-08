@@ -26,6 +26,9 @@
     "https://raw.githubusercontent.com/514475844/songloft-speaker-remote/main/plugin.json",
     "https://raw.githubusercontent.com/514475844/songloft-plugin-osu-music/main/plugin.json",
     "https://raw.githubusercontent.com/514475844/songloft-plugin-audio-fx/main/plugin.json",
-    "https://raw.githubusercontent.com/514475844/songloft-plugin-watch-mv/main/plugin.json"
+    "https://raw.githubusercontent.com/514475844/songloft-plugin-watch-mv/main/plugin.json",
+    "https://raw.githubusercontent.com/514475844/songloft-plugin-pinyin-search/main/plugin.json",
+    "https://raw.githubusercontent.com/514475844/songloft-plugin-lyric-finder/main/plugin.json",
+    "https://raw.githubusercontent.com/514475844/songloft-plugin-song-identify/main/plugin.json"
   ]
 }
