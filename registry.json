@@ -29,6 +29,7 @@
     "https://raw.githubusercontent.com/514475844/songloft-plugin-watch-mv/main/plugin.json",
     "https://raw.githubusercontent.com/514475844/songloft-plugin-pinyin-search/main/plugin.json",
     "https://raw.githubusercontent.com/514475844/songloft-plugin-lyric-finder/main/plugin.json",
-    "https://raw.githubusercontent.com/514475844/songloft-plugin-song-identify/main/plugin.json"
+    "https://raw.githubusercontent.com/514475844/songloft-plugin-song-identify/main/plugin.json",
+    "https://raw.githubusercontent.com/514475844/songloft-plugin-music-aggregator/main/plugin.json"
   ]
 }
